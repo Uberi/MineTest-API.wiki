@@ -1,14 +1,14 @@
-[Minetest API](wiki/Home)
+[Minetest API](Home)
 
-* [Getting Started](wiki/intro)
+* [Getting Started](intro)
 * [Methods](method/index)
 * [Types](type/index)
-* [Paths](wiki/paths)
-* [Naming](wiki/naming)
-* [Registry](wiki/registry)
-* [Nodes](wiki/nodes)
-* [Items](wiki/items)
-* [Formspec](wiki/formspec)
+* [Paths](paths)
+* [Naming](naming)
+* [Registry](registry)
+* [Nodes](nodes)
+* [Items](items)
+* [Formspec](formspec)
 
 Modify and Extend Minetest
 ==========================
