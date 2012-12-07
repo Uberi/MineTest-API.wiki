@@ -244,21 +244,21 @@ Afterword
 
 ### Minetest Links
 
-  * [Minetest](http://minetest.net/)
-  * [Forum](http://minetest.net/forum/)
-  * [Github](https://github.com/celeron55/minetest)
-  * [Gamewiki](http://gamewiki.minetest.net/)
+* [Minetest](http://minetest.net/)
+* [Forum](http://minetest.net/forum/)
+* [Github](https://github.com/celeron55/minetest)
+* [Gamewiki](http://gamewiki.minetest.net/)
 
 ### Lua Links
 
-  * [Lua Manual](http://www.lua.org/manual/5.1/)
-  * [Learning Lua](http://lua-users.org/wiki/LearningLua)
+* [Lua Manual](http://www.lua.org/manual/5.1/)
+* [Learning Lua](http://lua-users.org/wiki/LearningLua)
 
 ### We're Social
 
-  * [Facebook](http://www.facebook.com/pages/Minetest-c55/154629281259953)
-  * [Twitter](https://twitter.com/Minetest_c55)
-  * [Google +](https://plus.google.com/116830764303517937720)
+* [Facebook](http://www.facebook.com/pages/Minetest-c55/154629281259953)
+* [Twitter](https://twitter.com/Minetest_c55)
+* [Google +](https://plus.google.com/116830764303517937720)
 
 ### Chat with us
 

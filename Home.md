@@ -1,8 +1,8 @@
 [Minetest API](wiki/Home)
 
 * [Getting Started](wiki/intro)
-* [Methods](wiki/method/index)
-* [Types](wiki/type/index)
+* [Methods](method/index)
+* [Types](type/index)
 * [Paths](wiki/paths)
 * [Naming](wiki/naming)
 * [Registry](wiki/registry)
