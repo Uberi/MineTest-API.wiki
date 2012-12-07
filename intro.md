@@ -93,7 +93,7 @@ Next, create a file called `init.lua` and paste in the following:
     	groups = {snappy=1,choppy=2,oddly_breakable_by_hand=2,flammable=3},
     })
 
-You can download the image by right clicking [tutorial_decowood.png](img/tutorial_decowood.png) and then click save as.
+You can download the image by right clicking [tutorial_decowood.png](wiki/img/tutorial_decowood.png) and then click save as.
 
 The function `[minetest.register_node](method/minetest.register_node)(name, table)` is responsible for adding new blocks to the game. Nodes are blocks as well as torches, signs, etc.
 
