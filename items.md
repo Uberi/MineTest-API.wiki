@@ -1,14 +1,14 @@
-[Minetest API](Home)
+[Minetest API](wiki/Home)
 
-* [Getting Started](intro)
-* [Methods](method/index)
-* [Types](type/index)
-* [Paths](paths)
-* [Naming](naming)
-* [Registry](registry)
-* [Nodes](nodes)
-* [Items](items)
-* [Formspec](formspec)
+* [Getting Started](wiki/intro)
+* [Methods](wiki/method/index)
+* [Types](wiki/type/index)
+* [Paths](wiki/paths)
+* [Naming](wiki/naming)
+* [Registry](wiki/registry)
+* [Nodes](wiki/nodes)
+* [Items](wiki/items)
+* [Formspec](wiki/formspec)
 
 Items
 =====

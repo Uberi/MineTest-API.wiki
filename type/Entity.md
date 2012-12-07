@@ -12,7 +12,7 @@ Syntax
     {
     	(Deprecated: Everything in object properties is read directly from here)
     
-    	initial_properties = initial object properties,
+    	initial_properties = [object_properties](object_properties.html),
     
     	on_activate = function(self, staticdata, dtime_s),
     	on_step = function(self, dtime),

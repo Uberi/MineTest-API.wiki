@@ -22,7 +22,6 @@ Types
 * [facedir](facedir.html) - 
 * [float](float.html) - Floating point
 * [function](function.html) - 
-* [initial object properties](initial_object_properties.html) - 
 * [integer](integer.html) - Integer
 * [inventorylocation](inventorylocation.html) - 
 * [InvRef](InvRef.html) - Reference to an inventory
@@ -32,6 +31,7 @@ Types
 * [Node](Node.html) - Nodes (Blocks)
 * [NodeMetaRef](NodeMetaRef.html) - 
 * [NodeTimerRef](NodeTimerRef.html) - 
+* [object_properties](object_properties.html) - 
 * [ObjectRef](ObjectRef.html) - 
 * [PerlinNoise](PerlinNoise.html) - 
 * [pointed_thing](pointed_thing.html) - 
