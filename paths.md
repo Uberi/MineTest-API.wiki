@@ -100,7 +100,7 @@ Modpack directory structure
     `-- another
 
 * `modname`
-The location of this directory can be fetched by using `[minetest.get_modpath](../../../method/view/name/minetest.get_modpath)(modname)`
+The location of this directory can be fetched by using `[minetest.get_modpath](minetest.get_modpath)(modname)`
 
 * `depends.txt`
 List of mods that have to be loaded before loading this mod. A single line contains a single modname.

@@ -48,7 +48,7 @@ Usage:
 * Groups always have a rating associated with them. If there is no useful meaning for a rating for an enabled group, it shall be 1.
 * When not defined, the rating of a group defaults to 0. Thus when you read groups, you must interpret nil and 0 as the same value, 0.
 
-You can read the rating of a group for an item or a node by using `[minetest.get_item_group](../../../method/view/name/minetest.get_item_group)(itemname, groupname)`
+You can read the rating of a group for an item or a node by using `[minetest.get_item_group](minetest.get_item_group)(itemname, groupname)`
 
 ### Groups of items
 

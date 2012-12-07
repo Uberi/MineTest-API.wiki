@@ -31,20 +31,20 @@ Global tables
 
 Anything added using certain `minetest.register_*` functions get added to the global `minetest.registered_*` tables.
 
-`[minetest.register_entity](method/minetest.register_entity)(name, prototype table)`
+`[minetest.register_entity](minetest.register_entity)(name, prototype table)`
 
      -> minetest.registered_entities[name]
 
-`[minetest.register_node](method/minetest.register_node)(name, node definition)`
+`[minetest.register_node](minetest.register_node)(name, node definition)`
 
      -> minetest.registered_items[name]
      -> minetest.registered_nodes[name]
 
-`[minetest.register_tool](method/minetest.register_tool)(name, item definition)`
+`[minetest.register_tool](minetest.register_tool)(name, item definition)`
 
      -> minetest.registered_items[name]
 
-`[minetest.register_craftitem](method/minetest.register_craftitem)(name, item definition)`
+`[minetest.register_craftitem](minetest.register_craftitem)(name, item definition)`
 
      -> minetest.registered_items[name]
 
@@ -60,9 +60,9 @@ Note that in some cases you will stumble upon things that are not contained in t
 >    end
 >    local drawtype = get_nodedef_field(nodename, "drawtype")
 
-> Example 2: [minetest.get_item_group](method/minetest.get_item_group)(name, group) has been implemented as:
+> Example 2: [minetest.get_item_group](minetest.get_item_group)(name, group) has been implemented as:
 >
->    function [minetest.get_item_group](method/minetest.get_item_group)(name, group)
+>    function [minetest.get_item_group](minetest.get_item_group)(name, group)
 >    	if not minetest.registered_items[name] or not
 >    		minetest.registered_items[name].groups[group] then
 >    		return 0

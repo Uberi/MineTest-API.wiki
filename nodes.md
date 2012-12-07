@@ -33,8 +33,8 @@ The functions of `param1` and `param2` are determined by certain fields in the n
 * `drawtype == "flowingliquid"` The drawn liquid level is read from param2
 * `drawtype == "torchlike"`
 * `drawtype == "signlike"`
-* `paramtype2 == "wallmounted"` The rotation of the node is stored in param2. You can make this value by using `[minetest.dir_to_wallmounted](method/minetest.dir_to_wallmounted)()`.
-* `paramtype2 == "facedir"` The rotation of the node is stored in param2. Furnaces and chests are rotated this way. Can be made by using `[minetest.dir_to_facedir](method/minetest.dir_to_facedir)()`.
+* `paramtype2 == "wallmounted"` The rotation of the node is stored in param2. You can make this value by using `[minetest.dir_to_wallmounted](minetest.dir_to_wallmounted)()`.
+* `paramtype2 == "facedir"` The rotation of the node is stored in param2. Furnaces and chests are rotated this way. Can be made by using `[minetest.dir_to_facedir](minetest.dir_to_facedir)()`.
 
 Node Metadata
 -------------
@@ -61,7 +61,7 @@ Example stuff:
     meta:set_string("infotext", "Chest");
     local inv = meta:get_inventory()
     inv:set_size("main", 8*4)
-    print([dump](method/dump)(meta:to_table()))
+    print([dump](dump)(meta:to_table()))
     meta:from_table({
     	inventory = {
     		main = {[1] = "default:dirt", [2] = "", [3] = "", [4] = "", [5] = "", [6] = "", [7] = "", [8] = "", [9] = "", [10] = "", [11] = "", [12] = "", [13] = "", [14] = "default:cobble", [15] = "", [16] = "", [17] = "", [18] = "", [19] = "", [20] = "default:cobble", [21] = "", [22] = "", [23] = "", [24] = "", [25] = "", [26] = "", [27] = "", [28] = "", [29] = "", [30] = "", [31] = "", [32] = ""}

@@ -28,13 +28,13 @@ The `:` prefix can also be used for maintaining backwards compatibility.
 
 ## Aliases
 
-Aliases can be added by using `[minetest.register_alias](method/minetest.register_alias)(name, convert_to)`
+Aliases can be added by using `[minetest.register_alias](minetest.register_alias)(name, convert_to)`
 
 This will make Minetest to convert things called name to things called convert_to.
 
 This can be used for maintaining backwards compatibility.
 
-This can be also used for setting quick access names for things, eg. if you have an item called `epiclylongmodname:stuff`, you could do `[minetest.register_alias](method/minetest.register_alias)("stuff", "epiclylongmodname:stuff")` and be able to use the chat command `/giveme stuff`.
+This can be also used for setting quick access names for things, eg. if you have an item called `epiclylongmodname:stuff`, you could do `[minetest.register_alias](minetest.register_alias)("stuff", "epiclylongmodname:stuff")` and be able to use the chat command `/giveme stuff`.
 
 ## Textures
 
