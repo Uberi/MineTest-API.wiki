@@ -1,14 +1,14 @@
-[Minetest API](index.html)
+[Minetest API](Home)
 
-* [Getting Started](intro.html)
-* [Methods](method/index.html)
-* [Types](type/index.html)
-* [Paths](paths.html)
-* [Naming](naming.html)
-* [Registry](registry.html)
-* [Nodes](nodes.html)
-* [Items](items.html)
-* [Formspec](formspec.html)
+* [Getting Started](intro)
+* [Methods](method/index)
+* [Types](type/index)
+* [Paths](paths)
+* [Naming](naming)
+* [Registry](registry)
+* [Nodes](nodes)
+* [Items](items)
+* [Formspec](formspec)
 
 Naming
 ======
@@ -28,13 +28,13 @@ The `:` prefix can also be used for maintaining backwards compatibility.
 
 ## Aliases
 
-Aliases can be added by using `[minetest.register_alias](method/minetest.register_alias.html)(name, convert_to)`
+Aliases can be added by using `[minetest.register_alias](method/minetest.register_alias)(name, convert_to)`
 
 This will make Minetest to convert things called name to things called convert_to.
 
 This can be used for maintaining backwards compatibility.
 
-This can be also used for setting quick access names for things, eg. if you have an item called `epiclylongmodname:stuff`, you could do `[minetest.register_alias](method/minetest.register_alias.html)("stuff", "epiclylongmodname:stuff")` and be able to use the chat command `/giveme stuff`.
+This can be also used for setting quick access names for things, eg. if you have an item called `epiclylongmodname:stuff`, you could do `[minetest.register_alias](method/minetest.register_alias)("stuff", "epiclylongmodname:stuff")` and be able to use the chat command `/giveme stuff`.
 
 ## Textures
 

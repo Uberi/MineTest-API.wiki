@@ -1,14 +1,14 @@
-[Minetest API](index.html)
+[Minetest API](Home)
 
-* [Getting Started](intro.html)
-* [Methods](method/index.html)
-* [Types](type/index.html)
-* [Paths](paths.html)
-* [Naming](naming.html)
-* [Registry](registry.html)
-* [Nodes](nodes.html)
-* [Items](items.html)
-* [Formspec](formspec.html)
+* [Getting Started](intro)
+* [Methods](method/index)
+* [Types](type/index)
+* [Paths](paths)
+* [Naming](naming)
+* [Registry](registry)
+* [Nodes](nodes)
+* [Items](items)
+* [Formspec](formspec)
 
 Formspec
 ========

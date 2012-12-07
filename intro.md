@@ -1,14 +1,14 @@
-[Minetest API](index.html)
+[Minetest API](Home)
 
-* [Getting Started](intro.html)
-* [Methods](method/index.html)
-* [Types](type/index.html)
-* [Paths](paths.html)
-* [Naming](naming.html)
-* [Registry](registry.html)
-* [Nodes](nodes.html)
-* [Items](items.html)
-* [Formspec](formspec.html)
+* [Getting Started](intro)
+* [Methods](method/index)
+* [Types](type/index)
+* [Paths](paths)
+* [Naming](naming)
+* [Registry](registry)
+* [Nodes](nodes)
+* [Items](items)
+* [Formspec](formspec)
 
 Getting Started
 ===============
@@ -29,9 +29,9 @@ Modding Basics
 
 There are the three types of object that can be defined in Minetest. The type of the object is important as it plays a part in the properties of that object.
 
-* **Node** ([minetest.register_node](method/minetest.register_node.html)): A block from the world
-* **Tool** ([minetest.register_tool](method/minetest.register_tool.html)): A tool/weapon that can dig and damage things according to tool_capabilities
-* **Craftitem** ([minetest.register_craftitem](method/minetest.register_craftitem.html)): A miscellaneous item
+* **Node** ([minetest.register_node](method/minetest.register_node)): A block from the world
+* **Tool** ([minetest.register_tool](method/minetest.register_tool)): A tool/weapon that can dig and damage things according to tool_capabilities
+* **Craftitem** ([minetest.register_craftitem](method/minetest.register_craftitem)): A miscellaneous item
 
 ### Mod packs and item names
 
@@ -88,14 +88,14 @@ First, create a folder called `tutorial` in the minetest mods folder.
 
 Next, create a file called `init.lua` and paste in the following:
 
-    [minetest.register_node](method/minetest.register_node.html)("tutorial:decowood", {
+    [minetest.register_node](method/minetest.register_node)("tutorial:decowood", {
     	tiles = {"tutorial_decowood.png"},
     	groups = {snappy=1,choppy=2,oddly_breakable_by_hand=2,flammable=3},
     })
 
 You can download the image by right clicking [tutorial_decowood.png](img/tutorial_decowood.png) and then click save as.
 
-The function `[minetest.register_node](method/minetest.register_node.html)(name, table)` is responsible for adding new blocks to the game. Nodes are blocks as well as torches, signs, etc.
+The function `[minetest.register_node](method/minetest.register_node)(name, table)` is responsible for adding new blocks to the game. Nodes are blocks as well as torches, signs, etc.
 
 It takes 2 Parameters: The name of the new block `tutorial:decowood`, and a table containing the properties of the block.
 
@@ -134,7 +134,7 @@ Let's make a crafting recipe for the decorative wood.
 
 Just add this to your `init.lua` file:
 
-    [minetest.register_craft](method/minetest.register_craft.html)({
+    [minetest.register_craft](method/minetest.register_craft)({
     	output = '"tutorial:decowood" 2',
     	recipe = {
     		{'default:wood', 'default:wood', ''},
@@ -143,7 +143,7 @@ Just add this to your `init.lua` file:
     	}
     })
 
-The function `[minetest.register_craft](method/minetest.register_craft.html)()` registers a crafting process, it defines the recipe for something.
+The function `[minetest.register_craft](method/minetest.register_craft)()` registers a crafting process, it defines the recipe for something.
 
 It takes 1 parameter which is a table that contains 2 properties: (and an optional third)
 
@@ -153,7 +153,7 @@ It takes 1 parameter which is a table that contains 2 properties: (and an option
 
 Let's define a cooking recipe to see how that works. This will allow the node to be placed in the top of a furnace which will convert it to another item. Fuel must be added to the bottom of the furnace for the craft to take effect.
 
-    [minetest.register_craft](method/minetest.register_craft.html)({
+    [minetest.register_craft](method/minetest.register_craft)({
     	type = "cooking",
     	recipe = "tutorial:decowood",
     	output = "default:wood",
@@ -162,7 +162,7 @@ Let's define a cooking recipe to see how that works. This will allow the node to
 Let's also define a fuel recipe. This will allow the node to be placed in the
 furnace to fuel cooking recipes.
 
-    [minetest.register_craft](method/minetest.register_craft.html)({
+    [minetest.register_craft](method/minetest.register_craft)({
     	type = "fuel",
     	recipe = "tutorial:decowood",
     	burntime = 7,
@@ -185,7 +185,7 @@ ABMs add actions to blocks. For instance, the tutorial-wood could become normal 
 
 Append this code to your init.lua:
 
-    [minetest.register_abm](method/minetest.register_abm.html)(
+    [minetest.register_abm](method/minetest.register_abm)(
     	{nodenames = {"tutorial:decowood"},
     	interval = 30,
     	chance = 1,
@@ -196,7 +196,7 @@ Append this code to your init.lua:
 
 Try it out! It's really annoying to see all your decowood creations destroyed after 30 seconds, they simply become normal wood.
 
-_But how does this work?_ The function `[minetest.register_abm](method/minetest.register_abm.html)()` registers an action for each block of the same type.
+_But how does this work?_ The function `[minetest.register_abm](method/minetest.register_abm)()` registers an action for each block of the same type.
 
 * `nodenames = {"tutorial:decowood'}` means that the action is processed for each decowood block. You could also try "default:stone" instead of that to turn all stone blocks into wood.
 * `interval = 30` means that the action is performed every 30 seconds. It starts counting at the beginning of the game. After 30 seconds all actions are processed, it doesn't matter when the block was placed. - This is not a per-block timer!
@@ -208,7 +208,7 @@ First of all the position parameter (more information later) and also a table wh
 
 So let's assume we want to create a mod that makes junglegrass grow above every dirt-with-grass block. This should be a slow process, one dirt-with-grass block after the other should be grown over. This is what we do:
 
-    [minetest.register_abm](method/minetest.register_abm.html)(
+    [minetest.register_abm](method/minetest.register_abm)(
     	{nodenames = {"default:dirt_with_grass"},
     	interval = 1,
     	chance = 100,

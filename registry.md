@@ -1,14 +1,14 @@
-[Minetest API](index.html)
+[Minetest API](Home)
 
-* [Getting Started](intro.html)
-* [Methods](method/index.html)
-* [Types](type/index.html)
-* [Paths](paths.html)
-* [Naming](naming.html)
-* [Registry](registry.html)
-* [Nodes](nodes.html)
-* [Items](items.html)
-* [Formspec](formspec.html)
+* [Getting Started](intro)
+* [Methods](method/index)
+* [Types](type/index)
+* [Paths](paths)
+* [Naming](naming)
+* [Registry](registry)
+* [Nodes](nodes)
+* [Items](items)
+* [Formspec](formspec)
 
 Registry
 ========
@@ -31,20 +31,20 @@ Global tables
 
 Anything added using certain `minetest.register_*` functions get added to the global `minetest.registered_*` tables.
 
-`[minetest.register_entity](method/minetest.register_entity.html)(name, prototype table)`
+`[minetest.register_entity](method/minetest.register_entity)(name, prototype table)`
 
      -> minetest.registered_entities[name]
 
-`[minetest.register_node](method/minetest.register_node.html)(name, node definition)`
+`[minetest.register_node](method/minetest.register_node)(name, node definition)`
 
      -> minetest.registered_items[name]
      -> minetest.registered_nodes[name]
 
-`[minetest.register_tool](method/minetest.register_tool.html)(name, item definition)`
+`[minetest.register_tool](method/minetest.register_tool)(name, item definition)`
 
      -> minetest.registered_items[name]
 
-`[minetest.register_craftitem](method/minetest.register_craftitem.html)(name, item definition)`
+`[minetest.register_craftitem](method/minetest.register_craftitem)(name, item definition)`
 
      -> minetest.registered_items[name]
 
@@ -60,9 +60,9 @@ Note that in some cases you will stumble upon things that are not contained in t
 >    end
 >    local drawtype = get_nodedef_field(nodename, "drawtype")
 
-> Example 2: [minetest.get_item_group](method/minetest.get_item_group.html)(name, group) has been implemented as:
+> Example 2: [minetest.get_item_group](method/minetest.get_item_group)(name, group) has been implemented as:
 >
->    function [minetest.get_item_group](method/minetest.get_item_group.html)(name, group)
+>    function [minetest.get_item_group](method/minetest.get_item_group)(name, group)
 >    	if not minetest.registered_items[name] or not
 >    		minetest.registered_items[name].groups[group] then
 >    		return 0
