@@ -150,6 +150,6 @@ Afterword
 
 ### Chat with us
 
-There are developers, modders, themers, server admins and players on IRC at [freenode](http://freenode.net/) on the channel #minetest ([chatlogs](http://irc.minetest.ru/minetest/))
+There are developers, modders, themers, server admins and players on IRC at [freenode](http://freenode.net/) on the channel #minetest ([chatlogs](http://irc.minetest.net/minetest/))
 
 [Webchat](http://webchat.freenode.net/?channels=minetest)
